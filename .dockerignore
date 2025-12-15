@@ -1,0 +1,69 @@
+# Git and version control
+.git
+.gitignore
+.gitattributes
+
+# Development and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Documentation
+README.md
+*.md
+
+# Environment files that shouldn't be in images
+.env
+.env.local
+.env.*.local
+
+# Node.js dependencies and build artifacts
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Laravel specific
+/src/storage/logs/
+/src/storage/framework/cache/
+/src/storage/framework/sessions/
+/src/storage/framework/testing/
+/src/storage/framework/views/
+/src/storage/app/
+/src/bootstrap/cache/
+/src/vendor/
+
+# Build and cache directories
+dist/
+build/
+.cache/
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Package managers
+composer.phar
+package-lock.json
+composer.lock
+
+# Development dependencies
+/src/.editorconfig
+/src/.gitattributes
+/src/vite.config.js
+/src/package.json
